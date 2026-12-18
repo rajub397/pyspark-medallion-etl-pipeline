@@ -18,6 +18,7 @@ data/silver/order_date=YYYY-MM-DD/ (Parquet)
        │
        ▼  [Gold Layer: Multi-Grain Daily Regional & Category KPI Aggregations]
 data/gold/ (Analytical KPI Parquet)
+```
 
 
 ## Key Engineering Highlights
